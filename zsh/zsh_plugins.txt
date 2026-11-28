@@ -1,5 +1,4 @@
 sorin-ionescu/prezto path:modules/helper
-# sorin-ionescu/prezto path:modules/archive
 sorin-ionescu/prezto path:modules/completion
 sorin-ionescu/prezto path:modules/directory
 sorin-ionescu/prezto path:modules/dpkg
@@ -12,5 +11,4 @@ sorin-ionescu/prezto path:modules/spectrum
 sorin-ionescu/prezto path:modules/rsync
 sorin-ionescu/prezto path:modules/syntax-highlighting
 
-zsh-users/zsh-syntax-highlighting
 zsh-users/zsh-history-substring-search
