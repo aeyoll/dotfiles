@@ -76,9 +76,9 @@ fpath=(~/dotfiles/zsh/completions $fpath)
 [[ -x /opt/homebrew/bin/brew ]] && fpath=(${fpath:#/usr/local/share/zsh/site-functions})
 fpath=(${^fpath}(N))
 
-# Lazy-load antidote.
-fpath+=(${ZDOTDIR:-~}/.antidote)
-autoload -Uz $fpath[-1]/antidote
+# Lazy-load antidote. Pin the file: $fpath[-1] is the last plugin dir once
+# FPATH is inherited (typeset -U fpath makes fpath+= a no-op if already present).
+autoload -Uz ${ZDOTDIR:-~}/.antidote/functions/antidote
 
 # Generate static file in a subshell when .zsh_plugins.txt is updated.
 if [[ ! $zsh_plugins -nt ${zsh_plugins:r}.txt ]]; then
